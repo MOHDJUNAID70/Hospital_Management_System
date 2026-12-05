@@ -222,13 +222,6 @@ MapStruct generates code at compile time — no reflection, no runtime overhead,
 
 ---
 
-## 📬 Contact
-
-**Mohd Junaid**
-- GitHub: [@MOHDJUNAID70](https://github.com/MOHDJUNAID70)
-- Email: mjunaid7082@gmail.com
-- LinkedIn: [linkedin.com/in/mohdjunaid04](https://linkedin.com/in/mohdjunaid04/)
-
 
 ## License
 
