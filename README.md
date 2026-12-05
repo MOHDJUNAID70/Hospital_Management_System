@@ -13,8 +13,7 @@
 
 A **fully deployed, concurrency-safe hospital backend** built to production standards. This isn't a tutorial project — it solves real engineering problems: preventing double-bookings under concurrent load, securing multi-role access, and building retry-safe APIs.
 
-**[📖 Swagger Docs](http://localhost:7060/api/swagger-ui.html)** · **[🚀 Live API](hospital-management-system-production-6d80.up.railway.app)** · **[📬 Contact](#contact)**
-
+**[📖 Swagger Docs](http://localhost:7060/api/swagger-ui.html)** · **[🚀 Live API](https://hospital-management-system-production-6d80.up.railway.app)** · **[📬 Contact](#contact)**
 ---
 
 ## ⚡ Why This Project Is Different
@@ -150,8 +149,8 @@ src/main/java/com/example/demo/
 
 ```bash
 # Clone
-git clone https://github.com/MOHDJUNAID70/Hospital-Management-System---SpringBoot.git
-cd Hospital-Management-System---SpringBoot
+git clone https://github.com/MOHDJUNAID70/Hospital_Management_System.git
+cd Hospital_Management_System
 
 # Configure DB + Redis in application.properties
 spring.datasource.url=jdbc:postgresql://localhost:5432/hospital_db
@@ -229,3 +228,8 @@ MapStruct generates code at compile time — no reflection, no runtime overhead,
 - GitHub: [@MOHDJUNAID70](https://github.com/MOHDJUNAID70)
 - Email: mjunaid7082@gmail.com
 - LinkedIn: [linkedin.com/in/mohdjunaid04](https://linkedin.com/in/mohdjunaid04/)
+
+
+## License
+
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
